@@ -1,0 +1,54 @@
+===========================
+Linux-Server-Health-Monitor
+===========================
+Hostname: ubuntu
+Date: Wed Dec  9 14:05:13 IST 2026
+uptime: up 3 hours, 20 minutes
+
+=============CPU Information==============
+CPU Model:
+Model name:                              Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz
+CPU Load Average:
+0.00 0.00 0.00 1/261 4160
+
+=======Mempory information=======
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       488Mi       455Mi       1.3Mi       805Mi       1.1Gi
+Swap:          1.6Gi          0B       1.6Gi
+
+ ==========Disk information =========
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  9.8G  5.9G  3.5G  63% /
+
+========system  Status=========
+ 14:05:13 up  3:20,  1 user,  load average: 0.00, 0.00, 0.00
+
+=========TOP Process========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        1943  0.0  2.9 502152 47896 ?        Ssl  10:50   0:03 /usr/libexec/fwupd/fwupd
+root        1205  0.0  2.8 1889968 46344 ?       Ssl  10:45   0:02 /usr/lib/snapd/snapd
+root        1280  0.0  2.0 126124 33068 ?        Ssl  10:45   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1199  0.0  1.8  46752 30128 ?        Ss   10:45   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         680  0.0  1.1  50516 18164 ?        S<s  10:45   0:01 /usr/lib/systemd/systemd-journald
+
+===============Network Information ================
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             192.168.110.135/24 metric 100 fe80::20c:29ff:fe4f:5cec/64 
+
+===========Network Connectivity=========
+ internet connectivity : Available 
+
+==============DNS Connectivity==============
+DNS resolution successful
+
+==========Disk Health Alert========
+current disk usage: 63%
+Disk  status: normal
+
+===========RAM Health Alert===========
+current RAM usage: 31%
+RAM status: Normal
+
+===========CPU load Alert=============
+current CPU load average: 0.00
+CPU load status: Normal
